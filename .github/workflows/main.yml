@@ -108,7 +108,7 @@ jobs:
     - name: Setup Hugo
       uses: peaceiris/actions-hugo@v3
       with:
-        # The site config and theme don't build with Hugo 0.158 or later yet
+        # The site config and theme use settings removed in newer versions (0.173.1 fails)
         hugo-version: '0.156.0'
         # extended: true
 
