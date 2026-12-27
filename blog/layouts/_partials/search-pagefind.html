@@ -1,0 +1,21 @@
+{{- /* The index is built after the site: see .github/actions/build/action.yml */ -}}
+<link href="{{ "_pagefind/pagefind-ui.css" | relURL }}" rel="stylesheet">
+<style>
+  #search {
+    --pagefind-ui-font: inherit;
+  }
+  [data-theme="dark"] #search {
+    --pagefind-ui-primary: #eee;
+    --pagefind-ui-text: #eee;
+    --pagefind-ui-background: #161b2e;
+    --pagefind-ui-border: #39405c;
+    --pagefind-ui-tag: #39405c;
+  }
+</style>
+<div id="search"></div>
+<script src="{{ "_pagefind/pagefind-ui.js" | relURL }}"></script>
+<script>
+  window.addEventListener('DOMContentLoaded', () => {
+    new PagefindUI({ element: '#search', baseUrl: '{{ "" | relURL }}', showImages: false });
+  });
+</script>

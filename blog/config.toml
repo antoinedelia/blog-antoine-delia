@@ -14,7 +14,7 @@ home = ["HTML", "RSS"]
 [params]
   header_image = "img/bg.jpg"
   SEOTitle = "Blog - Antoine Delia"
-  description = "See you later~"
+  description = "Le blog d'Antoine Delia : nouvelles, musique, voyages, culture et réflexions de fin de soirée."
   keyword = "Antoine Delia Blog"
   slogan = "~See you later~"
 
@@ -38,6 +38,13 @@ home = ["HTML", "RSS"]
   linkedin       = "https://www.linkedin.com/in/antoinedelia"
   stackoverflow  = "https://stackoverflow.com/users/4141606/antoine-delia"
   github         = "https://github.com/antoinedelia"
+
+# Without this, Hugo picks the theme's page.html, which shows no title or date
+[[cascade]]
+  layout = "post"
+  [cascade.target]
+    path = "/post/**"
+    kind = "page"
 
 [markup]
   [markup.tableOfContents]

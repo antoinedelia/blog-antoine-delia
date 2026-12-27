@@ -31,7 +31,7 @@
 
 ## 🚀 Run it locally
 
-You need [Hugo](https://gohugo.io/installation/), in the version set in [`main.yml`](.github/workflows/main.yml). The theme is a git submodule, hence the extra option:
+You need [Hugo](https://gohugo.io/installation/), in the version set in [`action.yml`](.github/actions/build/action.yml). The theme is a git submodule, hence the extra option:
 
 ```sh
 git clone --recurse-submodules https://github.com/antoinedelia/blog-antoine-delia.git
@@ -39,7 +39,7 @@ cd blog-antoine-delia/blog
 hugo serve --buildDrafts
 ```
 
-Then open <http://localhost:1313>.
+Then open <http://localhost:1313>. The search page needs an index, which [Pagefind](https://pagefind.app) builds from the finished site. To try it, run `hugo && npx pagefind --serve` instead.
 
 ## ✍️ Write a post
 
@@ -59,13 +59,14 @@ draft: true
 ---
 ```
 
-Remove `draft: true` when it is ready. Images go in `blog/static/img/my-post/`, and are used as `/img/my-post/photo.jpg`.
+Open a pull request to see the post in a preview, even while it is a draft. Remove `draft: true` when it is ready. Images go in `blog/static/img/my-post/`, and are used as `/img/my-post/photo.jpg`.
 
 ## 🏗️ From commit to cloud
 
 ```mermaid
 flowchart LR
-    PR[Pull request] --> Check[Hugo build and<br>Terraform plan]
+    PR[Pull request] --> Preview[Preview on GitHub Pages]
+    PR --> Plan[Terraform plan]
     PR -->|merge| Master[master]
     Master --> Apply[Terraform apply]
     Apply --> S3[(S3 bucket)]
@@ -73,19 +74,22 @@ flowchart LR
     CF --> Site([blog.antoinedelia.fr])
 ```
 
-Only what changed is built and deployed: the posts, the infrastructure, or both.
+- **Opening a pull request** publishes a preview (see "View deployment" on the pull request) and shows the Terraform plan if the infrastructure changed. The preview is removed when the pull request is closed.
+- **Merging into `master`** deploys only what changed: the posts, the infrastructure, or both.
 
 ## 🗂️ Project structure
 
 ```text
 blog/
 ├── config.toml       Site settings
+├── pagefind.yml      Search settings
 ├── content/post/     The posts, in Markdown
 ├── layouts/          Changes made on top of the theme
 ├── static/img/       Images
 └── themes/           Clean White theme (git submodule)
 terraform/            AWS infrastructure
-.github/workflows/    Build and deployment
+.github/actions/      Build of the site and its search index
+.github/workflows/    Previews and deployment
 ```
 
 Theme: [Clean White](https://github.com/zhaohuabing/hugo-theme-cleanwhite) by Huabing Zhao.

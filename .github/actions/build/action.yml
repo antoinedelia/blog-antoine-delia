@@ -1,0 +1,30 @@
+name: Build the blog
+description: Builds the site and its search index into its public folder
+
+inputs:
+  base-url:
+    description: Address of the site, when it isn't the one in config.toml
+    default: ''
+  directory:
+    description: Folder of the Hugo site
+    default: blog
+
+runs:
+  using: composite
+  steps:
+    - name: Setup Hugo
+      uses: peaceiris/actions-hugo@v3
+      with:
+        # Not updated by Dependabot. Compare the built site before changing it.
+        hugo-version: '0.173.1'
+
+    - name: Build
+      shell: bash
+      working-directory: ${{ inputs.directory }}
+      env:
+        BASE_URL: ${{ inputs.base-url }}
+        # Not updated by Dependabot
+        PAGEFIND_VERSION: '1.6.0'
+      run: |
+        hugo ${BASE_URL:+--baseURL "$BASE_URL"}
+        npx --yes "pagefind@$PAGEFIND_VERSION"
