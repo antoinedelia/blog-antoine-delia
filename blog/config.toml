@@ -1,5 +1,5 @@
 baseURL = 'https://blog.antoinedelia.fr/'
-languageCode = 'fr-FR'
+locale = 'fr-FR'
 title = 'Blog - Antoine Delia'
 theme = "hugo-theme-cleanwhite"
 preserveTaxonomyNames = true
