@@ -1,8 +1,16 @@
-{{- /* Copy of the theme's baseof.html with .Site.Language.Locale, as Hugo removed .Site.LanguageCode.
-       Delete it once the theme is fixed. */ -}}
+{{- /* Copy of the theme's baseof.html, with .Site.Language.Locale (Hugo removed .Site.LanguageCode)
+       and fixes to the head. */ -}}
 <!DOCTYPE html>
 <html lang="{{ .Site.Language.Locale }}">
-{{ partial "head.html" . }}
+{{- /* The theme gives posts the description of the site, and a share image URL with a double slash */ -}}
+{{ $head := partial "head.html" . }}
+{{ if and .IsPage (not .Description) }}
+  {{ $attribute := `content="%s"` }}
+  {{ $summary := .Summary | replaceRE `(?s)<h[1-6].*?</h[1-6]>` "" | plainify | htmlUnescape }}
+  {{ $summary = replaceRE `\s+` " " $summary | strings.TrimSpace | truncate 160 }}
+  {{ $head = replace $head (printf $attribute (htmlEscape site.Params.description)) (printf $attribute (htmlEscape $summary)) }}
+{{ end }}
+{{ replace $head (printf "%s/img/" site.BaseURL) (absURL "img/") | safeHTML }}
 {{ partial "nav.html" . }}
 <!-- Page Header -->
 {{ block "header" .}}

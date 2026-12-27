@@ -1,0 +1,7 @@
+# Search index: only the posts, whose addresses start with the year
+site: public
+output_subdir: _pagefind
+glob: "2[0-9][0-9][0-9]/**/*.html"
+exclude_selectors:
+  - .sidebar-container
+  - .pager
