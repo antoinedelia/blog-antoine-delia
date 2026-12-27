@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Tops on Blog - Antoine Delia</title>
+		<link>https://antoinedelia.github.io/blog-antoine-delia/pr-44/top/</link>
+		<description>Recent content in Tops on Blog - Antoine Delia</description>
+		<generator>Hugo</generator>
+		<language>fr-FR</language>
+		
+		
+		
+		
+			<atom:link href="https://antoinedelia.github.io/blog-antoine-delia/pr-44/top/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title></title>
+				<link>https://antoinedelia.github.io/blog-antoine-delia/pr-44/top/about/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://antoinedelia.github.io/blog-antoine-delia/pr-44/top/about/</guid>
+				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;Un &lt;em&gt;&lt;strong&gt;blog&lt;/strong&gt;&lt;/em&gt; est un type de site web utilisé pour la publication périodique et régulière d’articles et rendant compte d’une actualité autour d’un sujet donné ou d’une profession. – Wikipédia&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;Avant de me lancer dans la création de ce blog, je ne peux m’empêcher de lire la définition de celui-ci. On se rappelle l’époque des skyblogs où chaque pré-adolescent en avait un et où chacun racontait sa vie. &lt;strong&gt;C’était une manière de montrer au monde que l’on existe.&lt;/strong&gt; Est-ce que c’est le but de ce blog ? Prouver que j’existe ? &lt;strong&gt;Non&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Catégorie Personnel</title>
+				<link>https://antoinedelia.github.io/blog-antoine-delia/pr-44/top/personnel/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://antoinedelia.github.io/blog-antoine-delia/pr-44/top/personnel/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Posts Archive</title>
+				<link>https://antoinedelia.github.io/blog-antoine-delia/pr-44/top/archive/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://antoinedelia.github.io/blog-antoine-delia/pr-44/top/archive/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>
