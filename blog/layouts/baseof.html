@@ -1,0 +1,47 @@
+{{- /* Copy of the theme's baseof.html, with .Site.Language.Locale (Hugo removed .Site.LanguageCode)
+       and fixes to the head. */ -}}
+<!DOCTYPE html>
+<html lang="{{ .Site.Language.Locale }}">
+{{- /* The theme gives posts the description of the site, and a share image URL with a double slash */ -}}
+{{ $head := partial "head.html" . }}
+{{ if and .IsPage (not .Description) }}
+  {{ $attribute := `content="%s"` }}
+  {{ $summary := .Summary | replaceRE `(?s)<h[1-6].*?</h[1-6]>` "" | plainify | htmlUnescape }}
+  {{ $summary = replaceRE `\s+` " " $summary | strings.TrimSpace | truncate 160 }}
+  {{ $head = replace $head (printf $attribute (htmlEscape site.Params.description)) (printf $attribute (htmlEscape $summary)) }}
+{{ end }}
+{{ replace $head (printf "%s/img/" site.BaseURL) (absURL "img/") | safeHTML }}
+{{ partial "nav.html" . }}
+<!-- Page Header -->
+{{ block "header" .}}
+<header class="intro-header" style="background-image: url('{{ .Site.Params.header_image | relURL }}')">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1 ">
+                <div class="site-heading">
+                    <h1>{{ .Site.Title}} </h1>
+                    <!--<hr class="small">-->
+		    <span class="subheading">{{ .Site.Params.slogan }}</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+{{ end }}
+
+{{ block "main" . }}
+{{ end }}
+
+{{ partial "footer.html" . }}
+{{ if .Store.Get "hasMermaid" }}
+  <!-- Use the UMD build instead of ESM so Cloudflare won't rewrite it -->
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"
+          data-cfasync="false" defer></script>
+  <script data-cfasync="false" defer>
+    document.addEventListener('DOMContentLoaded', function () {
+      mermaid.initialize({ startOnLoad: true, securityLevel: 'loose' });
+    });
+  </script>
+{{ end }}
+</body>
+</html>
