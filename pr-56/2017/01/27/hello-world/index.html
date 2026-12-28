@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="fr-FR">
+
+  
+  
+  
+  
+
+<head>
+    <meta charset="utf-8"><meta name="robots" content="noindex">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    
+    <script>
+    (function() {
+        
+        
+        const autoTheme = false;
+        if (autoTheme) {
+            document.documentElement.setAttribute('data-auto-theme', 'true');
+        }
+
+        const theme = localStorage.getItem('cleanwhite-theme') ||
+                      (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+    })();
+    </script>
+
+    
+    <meta property="og:site_name" content="Blog - Antoine Delia">
+    <meta property="og:type" content="article">
+
+    
+    <meta property="og:image" content="https://antoinedelia.github.io/blog-antoine-delia/pr-56/img/bg.jpg">
+    <meta property="twitter:image" content="https://antoinedelia.github.io/blog-antoine-delia/pr-56/img/bg.jpg" />
+    
+
+    
+    <meta name="title" content="Hello World!" />
+    <meta property="og:title" content="Hello World!" />
+    <meta property="twitter:title" content="Hello World!" />
+    
+
+    
+    <meta name="description" content="Un blog est un type de site web utilisé pour la publication périodique et régulière d’articles et rendant compte d’une actualité autour d’un sujet donné ou …">
+    <meta property="og:description" content="Un blog est un type de site web utilisé pour la publication périodique et régulière d’articles et rendant compte d’une actualité autour d’un sujet donné ou …" />
+    <meta property="twitter:description" content="Un blog est un type de site web utilisé pour la publication périodique et régulière d’articles et rendant compte d’une actualité autour d’un sujet donné ou …" />
+    
+
+    <meta property="og:url" content="https://antoinedelia.github.io/blog-antoine-delia/pr-56/2017/01/27/hello-world/" />
+
+    
+    <meta property="twitter:card" content="summary" />
+    
+    
+
+    <meta name="keyword"  content="Antoine Delia Blog">
+    <link rel="shortcut icon" href="/blog-antoine-delia/pr-56/img/favicon.ico">
+
+    <title>Hello World! | Blog - Antoine Delia</title>
+
+    <link rel="canonical" href="/blog-antoine-delia/pr-56/2017/01/27/hello-world/">
+
+    
+
+    
+    <link rel="stylesheet" href="/blog-antoine-delia/pr-56/css/bootstrap.min.css">
+
+    
+    <link rel="stylesheet" href="/blog-antoine-delia/pr-56/css/hugo-theme-cleanwhite.css">
+
+    
+    <link rel="stylesheet" href="/blog-antoine-delia/pr-56/css/theme-variables.css">
+
+    
+    <link rel="stylesheet" href="/blog-antoine-delia/pr-56/css/zanshang.min.css">
+
+    
+    <link rel="stylesheet" href="/blog-antoine-delia/pr-56/css/font-awesome.all.min.css">
+
+    
+    
+    
+    
+
+    
+    <script src="/blog-antoine-delia/pr-56/js/jquery.min.js"></script>
+
+    
+    <script src="/blog-antoine-delia/pr-56/js/bootstrap.min.js"></script>
+
+    
+    <script src="/blog-antoine-delia/pr-56/js/hux-blog.min.js"></script>
+
+    
+    <script src="/blog-antoine-delia/pr-56/js/lazysizes.min.js"></script>
+
+    
+    
+
+</head>
+
+
+
+      
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-VD4VGXMSF2');
+        }
+      </script>
+
+
+
+
+<nav class="navbar navbar-default navbar-custom navbar-fixed-top">
+
+    <div class="container-fluid">
+        
+        <div class="navbar-header page-scroll">
+            <button type="button" class="navbar-toggle">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+            <a class="navbar-brand" href="/blog-antoine-delia/pr-56/">Blog - Antoine Delia</a>
+        </div>
+
+        
+        
+        <div id="huxblog_navbar">
+            <div class="navbar-collapse">
+                <ul class="nav navbar-nav navbar-right">
+                    <li>
+                        <a href="/blog-antoine-delia/pr-56/">All Posts</a>
+                    </li>
+                    
+                        
+                        <li>
+                            <a href="/blog-antoine-delia/pr-56/categories/culture-club/">culture club</a>
+                        </li>
+                        
+                        <li>
+                            <a href="/blog-antoine-delia/pr-56/categories/musique/">musique</a>
+                        </li>
+                        
+                        <li>
+                            <a href="/blog-antoine-delia/pr-56/categories/personnel/">personnel</a>
+                        </li>
+                        
+                        <li>
+                            <a href="/blog-antoine-delia/pr-56/categories/r%C3%A9cits/">récits</a>
+                        </li>
+                        
+                        <li>
+                            <a href="/blog-antoine-delia/pr-56/categories/sur-le-web/">sur le web</a>
+                        </li>
+                        
+                    
+
+		    
+		            <li>
+                        <a href="/blog-antoine-delia/pr-56/search"><i class="fa fa-search"></i></a>
+		           </li>
+                    
+		            <li>
+                        <a href="#" id="theme-toggle" title="Toggle dark mode" style="opacity: 0;">
+                            <i class="fa fa-moon"></i>
+                            <i class="fa fa-sun" style="display: none;"></i>
+                        </a>
+		           </li>
+                    <script>
+                    (function() {
+                        
+                        var theme = localStorage.getItem('cleanwhite-theme') ||
+                                      (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+                        var toggleBtn = document.getElementById('theme-toggle');
+                        if (toggleBtn) {
+                            var moonIcon = toggleBtn.querySelector('.fa-moon');
+                            var sunIcon = toggleBtn.querySelector('.fa-sun');
+
+                            if (theme === 'dark') {
+                                if (moonIcon) moonIcon.style.display = 'none';
+                                if (sunIcon) sunIcon.style.display = 'inline';
+                                toggleBtn.setAttribute('title', 'Switch to light mode');
+                            } else {
+                                if (moonIcon) moonIcon.style.display = 'inline';
+                                if (sunIcon) sunIcon.style.display = 'none';
+                                toggleBtn.setAttribute('title', 'Switch to dark mode');
+                            }
+
+                            
+                            requestAnimationFrame(function() {
+                                toggleBtn.style.transition = 'opacity 0.2s ease';
+                                toggleBtn.style.opacity = '1';
+                            });
+                        }
+                    })();
+                    </script>
+                    
+                </ul>
+            </div>
+        </div>
+        
+    </div>
+    
+</nav>
+<script>
+    
+    
+    
+    var $body   = document.body;
+    var $toggle = document.querySelector('.navbar-toggle');
+    var $navbar = document.querySelector('#huxblog_navbar');
+    var $collapse = document.querySelector('.navbar-collapse');
+
+    $toggle.addEventListener('click', handleMagic)
+    function handleMagic(e){
+        if ($navbar.className.indexOf('in') > 0) {
+        
+            $navbar.className = " ";
+            
+            setTimeout(function(){
+                
+                if($navbar.className.indexOf('in') < 0) {
+                    $collapse.style.height = "0px"
+                }
+            },400)
+        }else{
+        
+            $collapse.style.height = "auto"
+            $navbar.className += " in";
+        }
+    }
+
+    
+    document.addEventListener('DOMContentLoaded', function() {
+        var navLinks = document.querySelectorAll('.navbar-collapse a');
+        navLinks.forEach(function(link) {
+            link.addEventListener('click', function() {
+                if ($navbar.className.indexOf('in') > 0) {
+                    
+                    $navbar.className = " ";
+                    setTimeout(function(){
+                        if($navbar.className.indexOf('in') < 0) {
+                            $collapse.style.height = "0px"
+                        }
+                    },400)
+                }
+            });
+        });
+    });
+</script>
+
+
+
+
+<style type="text/css">
+    header.intro-header {
+        background-image: url('/blog-antoine-delia/pr-56/img/bg.jpg')
+    }
+</style>
+
+<header class="intro-header" >
+
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+                <div class="post-heading">
+                    <div class="tags">
+                        
+                        <a class="tag" href="/blog-antoine-delia/pr-56/tags/personnel" title="Personnel">
+                            Personnel
+                        </a>
+                        
+                    </div>
+                    <h1>Hello World!</h1>
+                    <h2 class="subheading"></h2>
+                    <span class="meta">
+                        
+                            Posted by 
+                            
+                                Antoine Delia
+                             
+                            on 
+                            Friday, January 27, 2017
+                            
+                            
+                            
+                            
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+
+
+
+<article>
+    <div class="container">
+        <div class="row">
+
+            
+            <div class="
+                col-lg-8 col-lg-offset-2
+                col-md-10 col-md-offset-1
+                post-container">
+
+                
+                <blockquote>
+<p>Un <em><strong>blog</strong></em> est un type de site web utilisé pour la publication périodique et régulière d’articles et rendant compte d’une actualité autour d’un sujet donné ou d’une profession. – Wikipédia</p>
+</blockquote>
+<p>Avant de me lancer dans la création de ce blog, je ne peux m’empêcher de lire la définition de celui-ci. On se rappelle l’époque des skyblogs où chaque pré-adolescent en avait un et où chacun racontait sa vie. <strong>C’était une manière de montrer au monde que l’on existe.</strong> Est-ce que c’est le but de ce blog ? Prouver que j’existe ? <strong>Non</strong>.</p>
+<p><em>Mais alors Antoine, pourquoi fais-tu un blog ?</em></p>
+<p>C’est une question pertinente mais qui n’a pas de réponse. <strong>Je ne sais pas pourquoi j’écris un blog</strong>. Doit-on avoir une raison ? Ne peut-on pas entreprendre une activité sans savoir pourquoi ? Je pense que tant que cela nous plait nous ne devons pas nous poser de questions.</p>
+<p><em>De quoi va parler ton blog ?</em></p>
+<p>Je ne m’impose <strong>aucun thème et aucune limite.</strong> Je ne veux pas m’enfermer dans un sujet en particulier. Je veux pouvoir parler de tout, n’importe quand. Que ce soit en rapport avec l’actualité, ou tout simplement un GIF qui m’a fait rire, je ne parlerai ici que de thèmes qui m’intéressent.</p>
+<p><em>Est-ce que tu comptes publier tous les jours ?</em></p>
+<p>Là non plus je ne m’impose pas de rythme. Je connais mon côté <strong><a href="/blog-antoine-delia/pr-56/2017/02/07/just-do-it/">procrastinateur</a></strong> et je ne pourrais jamais me fixer d’objectif de temps. Cependant je m’efforcerai de publier à chaque fois que je trouve un sujet amusant. Et Dieu sait que cela m’arrive souvent.</p>
+<p><em>Quelles sont tes passions ?</em></p>
+<p>Je suis content de dire que j’étudie dans un domaine qui me plaît beaucoup : le <strong>développement logiciel</strong>. Le fait de pouvoir construire un site web ou une application libère mon côté créatif. A côté de ça, je suis un grand fan de <strong>musique électronique</strong>. Dès que j’ai du temps libre, je cherche de nouvelles musiques et je m’amuse à les mixer.</p>
+<p><em>Mais au fait, qui est-tu ?</em></p>
+<p> </p>
+<p><strong>Je m’appelle Antoine Delia et je suis un étudiant de 20 ans vivant à Toulouse.</strong></p>
+<p> </p>
+<p>Je vous souhaite à tous la bienvenue sur mon blog. En espérant que celui-ci pourra vous divertir. Je vous souhaite une bonne journée !</p>
+
+
+                
+
+                
+                <hr>
+                <ul class="pager">
+                    
+                    
+                    <li class="next">
+                        <a href="/blog-antoine-delia/pr-56/2017/01/27/douce-france/" data-toggle="tooltip" data-placement="top" title="Douce France">Next
+                            Post &rarr;</a>
+                    </li>
+                    
+                </ul>
+                
+
+                
+
+
+
+
+            </div>
+
+            
+            
+            <div class="
+                col-lg-2 col-lg-offset-0
+                visible-lg-block
+                sidebar-container
+                catalog-container">
+                <div class="side-catalog">
+                    <hr class="hidden-sm hidden-xs">
+                    <h5>
+                        <a class="catalog-toggle" href="#">CATALOG</a>
+                    </h5>
+                    <ul class="catalog-body"></ul>
+                </div>
+            </div>
+            
+
+            
+            <div class="
+                col-lg-8 col-lg-offset-2
+                col-md-10 col-md-offset-1
+                sidebar-container">
+
+                
+                
+                <section>
+                    <hr class="hidden-sm hidden-xs">
+                    <h5><a href="/blog-antoine-delia/pr-56/tags/">FEATURED TAGS</a></h5>
+                    <div class="tags">
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        <a href="/blog-antoine-delia/pr-56/tags/culture-club" title="culture club">
+                            culture club
+                        </a>
+                        
+                        
+                        
+                        <a href="/blog-antoine-delia/pr-56/tags/dernier-jour" title="dernier jour">
+                            dernier jour
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a href="/blog-antoine-delia/pr-56/tags/i-have-a-dream" title="i have a dream">
+                            i have a dream
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        <a href="/blog-antoine-delia/pr-56/tags/musique" title="musique">
+                            musique
+                        </a>
+                        
+                        
+                        
+                        <a href="/blog-antoine-delia/pr-56/tags/nostalgie" title="nostalgie">
+                            nostalgie
+                        </a>
+                        
+                        
+                        
+                        <a href="/blog-antoine-delia/pr-56/tags/personnel" title="personnel">
+                            personnel
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a href="/blog-antoine-delia/pr-56/tags/r%C3%A9cits" title="récits">
+                            récits
+                        </a>
+                        
+                        
+                        
+                        <a href="/blog-antoine-delia/pr-56/tags/sur-le-web" title="sur le web">
+                            sur le web
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        
+                    </div>
+                </section>
+                
+
+                
+                
+            </div>
+        </div>
+    </div>
+</article>
+
+
+
+
+<footer>
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+                <ul class="list-inline text-center">
+                    
+                    
+                    
+                    
+                    
+
+		            
+                    
+                    
+                    <li>
+                        <a target="_blank" href="https://github.com/antoinedelia">
+                            <span class="fa-stack fa-lg">
+                                <i class="fas fa-circle fa-stack-2x"></i>
+                                <i class="fab fa-github fa-stack-1x fa-inverse"></i>
+                            </span>
+                        </a>
+                    </li>
+		            
+                    
+                    
+                    
+                    <li>
+                        <a target="_blank" href="https://www.linkedin.com/in/antoinedelia">
+                            <span class="fa-stack fa-lg">
+                                <i class="fas fa-circle fa-stack-2x"></i>
+                                <i class="fab fa-linkedin fa-stack-1x fa-inverse"></i>
+                            </span>
+                        </a>
+                    </li>
+		           
+                    
+                    
+                    <li>
+                        <a target="_blank" href="https://stackoverflow.com/users/4141606/antoine-delia">
+                            <span class="fa-stack fa-lg">
+                                <i class="fas fa-circle fa-stack-2x"></i>
+                                <i class="fab fa-stack-overflow fa-stack-1x fa-inverse"></i>
+                            </span>
+                        </a>
+                    </li>
+                    
+                    
+                    
+                    
+                    
+            
+            
+            
+           
+                   <li>
+                       <a href='' rel="alternate" type="application/rss+xml" title="Blog - Antoine Delia" >
+                           <span class="fa-stack fa-lg">
+                               <i class="fas fa-circle fa-stack-2x"></i>
+                               <i class="fas fa-rss fa-stack-1x fa-inverse"></i>
+                           </span>
+                       </a>
+                   </li>
+            
+             </ul>
+		<p class="copyright text-muted">
+                    Copyright &copy; Blog - Antoine Delia 2026
+                    
+                </p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+
+
+<script>
+    function loadAsync(u, c) {
+      var d = document, t = 'script',
+          o = d.createElement(t),
+          s = d.getElementsByTagName(t)[0];
+      o.src = u;
+      if (c) { o.addEventListener('load', function (e) { c(null, e); }, false); }
+      s.parentNode.insertBefore(o, s);
+    }
+</script>
+
+
+
+
+
+
+<script>
+    
+    if($('#tag_cloud').length !== 0){
+        loadAsync("/js/jquery.tagcloud.js",function(){
+            $.fn.tagcloud.defaults = {
+                
+                color: {start: '#bbbbee', end: '#0085a1'},
+            };
+            $('#tag_cloud a').tagcloud();
+        })
+    }
+</script>
+
+
+<script>
+    (function() {
+        function updateTagcloudColors() {
+            const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+            const startColor = isDark ? '#808080' : '#bbbbee';
+            if($('#tag_cloud').length !== 0 && $.fn.tagcloud) {
+                $.fn.tagcloud.defaults = {
+                    color: {start: startColor, end: '#0085a1'},
+                };
+                $('#tag_cloud a').tagcloud();
+            }
+        }
+
+        
+        $(document).ready(function() {
+            updateTagcloudColors();
+        });
+
+        
+        const observer = new MutationObserver(function(mutations) {
+            mutations.forEach(function(mutation) {
+                if (mutation.attributeName === 'data-theme') {
+                    updateTagcloudColors();
+                }
+            });
+        });
+
+        observer.observe(document.documentElement, {
+            attributes: true,
+            attributeFilter: ['data-theme']
+        });
+    })();
+</script>
+
+
+<script>
+    loadAsync("https://cdn.jsdelivr.net/npm/fastclick@1.0.6/lib/fastclick.min.js", function(){
+        var $nav = document.querySelector("nav");
+        if($nav) FastClick.attach($nav);
+    })
+</script>
+
+
+<script src="/blog-antoine-delia/pr-56/js/theme-toggle.js"></script>
+
+
+
+
+
+
+<script type="text/javascript">
+    function generateCatalog(selector) {
+
+        
+        
+        
+        
+            _containerSelector = 'div.post-container'
+        
+
+        
+        var P = $(_containerSelector), a, n, t, l, i, c;
+        a = P.find('h1,h2,h3,h4,h5,h6');
+
+        
+        $(selector).html('')
+
+        
+        a.each(function () {
+            n = $(this).prop('tagName').toLowerCase();
+            i = "#" + $(this).prop('id');
+            t = $(this).text();
+            c = $('<a href="' + i + '" rel="nofollow" title="' + t + '">' + t + '</a>');
+            l = $('<li class="' + n + '_nav"></li>').append(c);
+            $(selector).append(l);
+        });
+        return true;
+    }
+
+    generateCatalog(".catalog-body");
+
+    
+    $(".catalog-toggle").click((function (e) {
+        e.preventDefault();
+        $('.side-catalog').toggleClass("fold")
+    }))
+
+    
+
+
+    loadAsync("\/blog-antoine-delia\/pr-56\/js\/jquery.nav.js", function () {
+        $('.catalog-body').onePageNav({
+            currentClass: "active",
+            changeHash: !1,
+            easing: "swing",
+            filter: "",
+            scrollSpeed: 700,
+            scrollOffset: 0,
+            scrollThreshold: .2,
+            begin: null,
+            end: null,
+            scrollChange: null,
+            padding: 80
+        });
+    });
+</script>
+
+
+
+
+
+
+
+</body>
+</html>
