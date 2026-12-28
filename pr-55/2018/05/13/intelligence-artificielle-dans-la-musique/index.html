@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="fr-FR">
+
+  
+  
+  
+  
+
+<head>
+    <meta charset="utf-8"><meta name="robots" content="noindex">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    
+    <script>
+    (function() {
+        
+        
+        const autoTheme = false;
+        if (autoTheme) {
+            document.documentElement.setAttribute('data-auto-theme', 'true');
+        }
+
+        const theme = localStorage.getItem('cleanwhite-theme') ||
+                      (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+    })();
+    </script>
+
+    
+    <meta property="og:site_name" content="Blog - Antoine Delia">
+    <meta property="og:type" content="article">
+
+    
+    <meta property="og:image" content="https://antoinedelia.github.io/blog-antoine-delia/pr-55/img/bg.jpg">
+    <meta property="twitter:image" content="https://antoinedelia.github.io/blog-antoine-delia/pr-55/img/bg.jpg" />
+    
+
+    
+    <meta name="title" content="Intelligence artificielle : au cœur de la musique de demain" />
+    <meta property="og:title" content="Intelligence artificielle : au cœur de la musique de demain" />
+    <meta property="twitter:title" content="Intelligence artificielle : au cœur de la musique de demain" />
+    
+
+    
+    <meta name="description" content="Lors de ma cinquième année à mon école d’ingénieurs, il nous a été demandé de faire un sujet de veille technologique. Concrètement, l’idée était de choisir un …">
+    <meta property="og:description" content="Lors de ma cinquième année à mon école d’ingénieurs, il nous a été demandé de faire un sujet de veille technologique. Concrètement, l’idée était de choisir un …" />
+    <meta property="twitter:description" content="Lors de ma cinquième année à mon école d’ingénieurs, il nous a été demandé de faire un sujet de veille technologique. Concrètement, l’idée était de choisir un …" />
+    
+
+    <meta property="og:url" content="https://antoinedelia.github.io/blog-antoine-delia/pr-55/2018/05/13/intelligence-artificielle-dans-la-musique/" />
+
+    
+    <meta property="twitter:card" content="summary" />
+    
+    
+
+    <meta name="keyword"  content="Antoine Delia Blog">
+    <link rel="shortcut icon" href="/blog-antoine-delia/pr-55/img/favicon.ico">
+
+    <title>Intelligence artificielle : au cœur de la musique de demain | Blog - Antoine Delia</title>
+
+    <link rel="canonical" href="/blog-antoine-delia/pr-55/2018/05/13/intelligence-artificielle-dans-la-musique/">
+
+    
+
+    
+    <link rel="stylesheet" href="/blog-antoine-delia/pr-55/css/bootstrap.min.css">
+
+    
+    <link rel="stylesheet" href="/blog-antoine-delia/pr-55/css/hugo-theme-cleanwhite.css">
+
+    
+    <link rel="stylesheet" href="/blog-antoine-delia/pr-55/css/theme-variables.css">
+
+    
+    <link rel="stylesheet" href="/blog-antoine-delia/pr-55/css/zanshang.min.css">
+
+    
+    <link rel="stylesheet" href="/blog-antoine-delia/pr-55/css/font-awesome.all.min.css">
+
+    
+    
+    
+    
+
+    
+    <script src="/blog-antoine-delia/pr-55/js/jquery.min.js"></script>
+
+    
+    <script src="/blog-antoine-delia/pr-55/js/bootstrap.min.js"></script>
+
+    
+    <script src="/blog-antoine-delia/pr-55/js/hux-blog.min.js"></script>
+
+    
+    <script src="/blog-antoine-delia/pr-55/js/lazysizes.min.js"></script>
+
+    
+    
+
+</head>
+
+
+
+      
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-VD4VGXMSF2');
+        }
+      </script>
+
+
+
+
+<nav class="navbar navbar-default navbar-custom navbar-fixed-top">
+
+    <div class="container-fluid">
+        
+        <div class="navbar-header page-scroll">
+            <button type="button" class="navbar-toggle">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+            <a class="navbar-brand" href="/blog-antoine-delia/pr-55/">Blog - Antoine Delia</a>
+        </div>
+
+        
+        
+        <div id="huxblog_navbar">
+            <div class="navbar-collapse">
+                <ul class="nav navbar-nav navbar-right">
+                    <li>
+                        <a href="/blog-antoine-delia/pr-55/">All Posts</a>
+                    </li>
+                    
+                        
+                        <li>
+                            <a href="/blog-antoine-delia/pr-55/categories/culture-club/">culture club</a>
+                        </li>
+                        
+                        <li>
+                            <a href="/blog-antoine-delia/pr-55/categories/musique/">musique</a>
+                        </li>
+                        
+                        <li>
+                            <a href="/blog-antoine-delia/pr-55/categories/personnel/">personnel</a>
+                        </li>
+                        
+                        <li>
+                            <a href="/blog-antoine-delia/pr-55/categories/r%C3%A9cits/">récits</a>
+                        </li>
+                        
+                        <li>
+                            <a href="/blog-antoine-delia/pr-55/categories/sur-le-web/">sur le web</a>
+                        </li>
+                        
+                    
+
+		    
+		            <li>
+                        <a href="/blog-antoine-delia/pr-55/search"><i class="fa fa-search"></i></a>
+		           </li>
+                    
+		            <li>
+                        <a href="#" id="theme-toggle" title="Toggle dark mode" style="opacity: 0;">
+                            <i class="fa fa-moon"></i>
+                            <i class="fa fa-sun" style="display: none;"></i>
+                        </a>
+		           </li>
+                    <script>
+                    (function() {
+                        
+                        var theme = localStorage.getItem('cleanwhite-theme') ||
+                                      (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+                        var toggleBtn = document.getElementById('theme-toggle');
+                        if (toggleBtn) {
+                            var moonIcon = toggleBtn.querySelector('.fa-moon');
+                            var sunIcon = toggleBtn.querySelector('.fa-sun');
+
+                            if (theme === 'dark') {
+                                if (moonIcon) moonIcon.style.display = 'none';
+                                if (sunIcon) sunIcon.style.display = 'inline';
+                                toggleBtn.setAttribute('title', 'Switch to light mode');
+                            } else {
+                                if (moonIcon) moonIcon.style.display = 'inline';
+                                if (sunIcon) sunIcon.style.display = 'none';
+                                toggleBtn.setAttribute('title', 'Switch to dark mode');
+                            }
+
+                            
+                            requestAnimationFrame(function() {
+                                toggleBtn.style.transition = 'opacity 0.2s ease';
+                                toggleBtn.style.opacity = '1';
+                            });
+                        }
+                    })();
+                    </script>
+                    
+                </ul>
+            </div>
+        </div>
+        
+    </div>
+    
+</nav>
+<script>
+    
+    
+    
+    var $body   = document.body;
+    var $toggle = document.querySelector('.navbar-toggle');
+    var $navbar = document.querySelector('#huxblog_navbar');
+    var $collapse = document.querySelector('.navbar-collapse');
+
+    $toggle.addEventListener('click', handleMagic)
+    function handleMagic(e){
+        if ($navbar.className.indexOf('in') > 0) {
+        
+            $navbar.className = " ";
+            
+            setTimeout(function(){
+                
+                if($navbar.className.indexOf('in') < 0) {
+                    $collapse.style.height = "0px"
+                }
+            },400)
+        }else{
+        
+            $collapse.style.height = "auto"
+            $navbar.className += " in";
+        }
+    }
+
+    
+    document.addEventListener('DOMContentLoaded', function() {
+        var navLinks = document.querySelectorAll('.navbar-collapse a');
+        navLinks.forEach(function(link) {
+            link.addEventListener('click', function() {
+                if ($navbar.className.indexOf('in') > 0) {
+                    
+                    $navbar.className = " ";
+                    setTimeout(function(){
+                        if($navbar.className.indexOf('in') < 0) {
+                            $collapse.style.height = "0px"
+                        }
+                    },400)
+                }
+            });
+        });
+    });
+</script>
+
+
+
+
+<style type="text/css">
+    header.intro-header {
+        background-image: url('/blog-antoine-delia/pr-55/img/bg.jpg')
+    }
+</style>
+
+<header class="intro-header" >
+
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+                <div class="post-heading">
+                    <div class="tags">
+                        
+                        <a class="tag" href="/blog-antoine-delia/pr-55/tags/musique" title="Musique">
+                            Musique
+                        </a>
+                        
+                        <a class="tag" href="/blog-antoine-delia/pr-55/tags/sur-le-web" title="Sur le web">
+                            Sur le web
+                        </a>
+                        
+                    </div>
+                    <h1>Intelligence artificielle : au cœur de la musique de demain</h1>
+                    <h2 class="subheading"></h2>
+                    <span class="meta">
+                        
+                            Posted by 
+                            
+                                Antoine Delia
+                             
+                            on 
+                            Sunday, May 13, 2018
+                            
+                            
+                            
+                            
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+
+
+
+<article>
+    <div class="container">
+        <div class="row">
+
+            
+            <div class="
+                col-lg-8 col-lg-offset-2
+                col-md-10 col-md-offset-1
+                post-container">
+
+                
+                <p>Lors de ma cinquième année à mon école d’ingénieurs, il nous a été demandé de faire un sujet de veille technologique. Concrètement, l’idée était de choisir un sujet en relation avec les nouvelles technologies et de réaliser une présentation en fin d’année sur ledit sujet. <a href="/blog-antoine-delia/pr-55/2018/03/04/maestro/">M’intéressant grandement à la musique</a> et aux avancées de l’intelligence artificielle, mon sujet était tout trouvé. Maintenant que cette présentation est derrière moi, je me suis dit qu’il serait intéressant de vous montrer l’étude que j’ai réalisée là-dessus. Sans plus attendre, laissez-moi vous présenter cette conférence sur :</p>
+<h1 style="text-align: center;">
+  La composition musicale par
+</h1>
+<h1 style="text-align: center;">
+  l’intelligence artificielle et son
+</h1>
+<h1 style="text-align: center;">
+  apprentissage via le deep learning
+</h1>
+<p> </p>
+<p>Je me doute que pour beaucoup d’entre vous, le terme de <em>deep learning</em> (voire celui d’<em>intelligence artificielle</em>) ne vous évoque peut-être rien. Mais ne vous inquiétez pas, je vais tout vous expliquer ici.</p>
+<h2 id="introduction">Introduction</h2>
+<h3 id="la-composition-musicale">La composition musicale</h3>
+<p>Avant toute chose, revoyons les bases de la musique. Concrètement une musique est tout simplement une suite de sons émettant une certaine fréquence audible pour les humains. Ainsi, une musique est définie en théorie musicale par trois éléments :</p>
+<ul>
+<li>Le rythme</li>
+</ul>
+<p>Il s’agit là du placement des notes dans le temps. Par exemple, une chanson de reggae a un rythme lent, car les notes sont beaucoup plus espacées entre elles. En musique, on parle alors de BPM (battements par minutes) pour se référer au rythme d’une chanson. Ce BPM varie selon le genre de musique en commençant dans les 50 BPM pour parfois atteindre les 200 BPM. Aujourd’hui, une chanson pop que vous entendez à la radio tourne en moyenne aux alentours des 120 BPM.</p>
+<ul>
+<li>La mélodie</li>
+</ul>
+<p>La mélodie représente une suite de notes jouées, tout simplement.</p>
+<ul>
+<li>L’harmonie</li>
+</ul>
+<p>Contrairement à la mélodie, une harmonie désigne la superposition de plusieurs notes en même temps.</p>
+<p>Une fois que ceci est maîtrisé, on peut désormais s’attaquer à la réalisation d’une chanson. La plupart du temps, une chanson reprendra une structure assez similaire à ce qui suit.</p>
+<ul style="list-style-type: circle;">
+  <li>
+    L&#8217;introduction
+  </li>
+</ul>
+<p>C’est ce qui permet d’introduire la chanson, de mettre en place les éléments mélodiques et harmoniques pour le reste de la chanson. On peut également s’en servir pour donner envie à l’auditeur de continuer son écoute. Un excellent exemple est la chanson Highway to Hell d’AC/DC où l’on reconnaît le titre dès les trois premières notes.</p>
+<ul style="list-style-type: circle;">
+  <li>
+    Le couplet
+  </li>
+</ul>
+<p>Le couplet représente la partie principale de notre chanson et se répète en général deux ou trois fois.</p>
+<ul style="list-style-type: circle;">
+  <li>
+    Le refrain
+  </li>
+</ul>
+<p>Si une chanson était un corps humain, on pourrait considérer le refrain comme son cœur. En effet, c’est ici que l’on va passer le message le plus important de la chanson et si l’auditeur doit retenir un passage de toute la musique, c’est bien celui-ci.</p>
+<ul style="list-style-type: circle;">
+  <li>
+    Le pont
+  </li>
+</ul>
+<p>Souvent situé juste avant le dernier refrain, le pont va provoquer une cassure dans la chanson, en jouant une mélodie totalement différente du reste pour se démarquer et reprendre l’attention de l’auditeur.</p>
+<ul style="list-style-type: circle;">
+  <li>
+    Le solo
+  </li>
+</ul>
+<p>On ne retrouve pas le solo dans toutes les chansons. Cette partie assez spéciale va mettre en avant un instrument, souvent la guitare dans les chansons rock. Il serait difficile de choisir parmi tous les incroyables solos, comme celui de Bohemian Rapsody de Queen ou encore dans Hotel California des Eagles.</p>
+<p>Vous pouvez vous amuser à écouter une chanson et à essayer de trouver chacune de ces parties. Au final, vous allez vous rendre compte que chaque chanson est structurée de la même manière, à peu de chose près.</p>
+<h3 id="l8217intelligence-artificielle">L’intelligence artificielle</h3>
+<p>Si vous avez allumé votre télévision ces dernières années, il est impossible que vous n’ayez pas entendu parler de l’intelligence artificielle. Cette technologie est utilisée par exemple pour la création de voitures autonomes, la reconnaissance automatique de visages ou encore dans les robots aspirateurs. L’idée globale est d’arriver à l’automatisation de comportements intelligents, et ainsi de résoudre des problèmes complexes qui demanderaient trop de ressources pour un être humain. Ainsi, lorsque le robot devra faire un choix, il va essayer de réfléchir à la meilleure façon de faire et cela à une vitesse hors norme.</p>
+<h3 id="le-deep-learning">Le deep learning</h3>
+<p>Bien que l’intelligence artificielle soit extrêmement intéressante, elle n’en reste pas moins limitée. En effet, si vous programmez un robot pour faire une tâche, il ne saura faire que cela, sans possibilité pour lui d’apprendre et de s’améliorer au fil du temps. C’est là que rentre en jeu le deep learning qui va avoir la capacité d’apprendre de nouvelles connaissances sans avoir été explicitement programmées à la base. Le principe fonctionne comme un réseau de neurones : pour chaque action, le robot va détecter si le résultat est positif ou négatif. En fonction de cela, il va attribuer une note à son choix. Ainsi, lorsqu’il devra à nouveau prendre une décision, il pourra s’aider de ce score pour changer sa manière de penser et éventuellement prendre une autre décision qui sera peut-être meilleure que celle d’avant.</p>
+<p>Pour développer mon propos, vous trouverez ci-dessous une image représentant grossièrement le fonctionnement d’un tel processus.</p>
+<p>
+  <img src="https://i0.wp.com/i.imgur.com/TbeCW3y.png?resize=800%2C681&amp;#038;ssl=1" alt="Intelligence artificielle : Explication du deep-learning, méthode avancée de l&rsquo;intelligence artificielle">
+
+
+<em>Explication du deep learning</em></p>
+<p>Ici, on donne à notre robot une photo de chat. Celui-ci va alors passer dans différentes couches qui ont pour chacune d’elles un but précis. Par exemple, la deuxième couche va essayer de reconnaître des traits caractéristiques des chats afin de savoir si oui ou non, l’image qu’il a reçue est bien celle d’un chat. Après avoir passé toutes les couches disponibles, le robot va proposer une solution. S’il a vu juste, il va mettre un score plus élevé sur les choix qu’il a faits pour trouver le résultat afin que lors d’un prochain essai, il soit en mesure de donner encore une fois la bonne réponse. À l’inverse, s’il s’est trompé, le score sera diminué afin de ne pas reproduire la même erreur.</p>
+<p>Ces explications sont assez simplifiées et je ne pourrais être sur à 100% de la véracité de celles-ci tant ce domaine est extrêmement complexe. Toutefois, je vous ai présenté ce que j’ai pu trouver et ce qui me semble être le minimum pour comprendre le sujet.</p>
+<h2 id="application-de-lia-dans-la-composition-musicale">Application de l’IA dans la composition musicale</h2>
+<p>C’est très beau tout ça, mais au final, comment faire pour appliquer cette intelligence artificielle dans le processus de composition d’une chanson ?</p>
+<p>Si l’on utilisait une intelligence artificielle sans aucun deep learning, on pourrait dire à notre machine de jouer la note Mi après un Do par exemple, ou lorsqu’on joue une mélodie montante, il faudrait la faire redescendre juste après. On pourrait très bien spécifier toutes les combinaisons possibles à notre robot, mais cela prendrait énormément un temps colossal tant les possibilités sont proches de l’infini.</p>
+<p>C’est pourquoi nous allons utiliser notre vieil ami le deep learning qui va se charger de tout ça. Tout ce que nous avons à faire, c’est de lui faire lire des tonnes de partitions de musiques et il va ainsi se créer son propre arbre de décision (un arbre de décision représente tous les choix possibles qu’une machine peut réaliser). De cette manière, lorsque l’on jouera quelques notes de musiques, notre robot va analyser toutes les possibilités qui lui sont possibles et jouer une suite de notes qui lui semblent les plus adaptées.</p>
+<h2 id="travaux-réalisés">Travaux réalisés</h2>
+<p>De nombreux projets sont en cours concernant le développement de machines capables de créer de la musique à l’aide d’une intelligence artificielle.</p>
+<h3 id="google-magenta">Google Magenta</h3>
+<p>Parmi ces projets, on retrouve notamment celui de Google appelé Google Magenta qui a pour but de faire avancer l’état de l’art dans l’intelligence artificielle pour la musique et la génération d’art ainsi qu’une tentative de construire une communauté d’artistes, de développeurs et de chercheurs autour d’un même thème commun : le deep learning. D’ailleurs, ce projet a déjà réussi à produire sa première musique sans aucune intervention humaine. Le résultat est assez basique, mais c’est un premier pas vers une musique 100% robotisée.</p>
+<h3 id="flow-machines">Flow Machines</h3>
+<p>Parlons maintenant du projet Flow Machines qui est un projet français ! Cocorico ! Ce projet va permettre à des artistes de générer des mélodies, des harmonies ou encore des voix afin de les aider dans leur processus créatif. François Pachet, le responsable de ce projet, assure qu’il “ne s’agissait pas du tout de cantonner les artistes dans un rôle de spectateur”, mais de “voir comment on peut faire des outils qui les aident, en les poussant à faire des choses nouvelles et différentes”. Récemment, les auteurs de ce projet ont mis en ligne leur premier album “Hello World” en collaboration avec leur outil d’intelligence artificielle. En voici un extrait.</p>
+<h2 id="pour-s8217amuser">Pour s’amuser</h2>
+<p>Si vous voulez vous amuser avec des outils sur l’intelligence artificielle dans la création musicale, je vous conseille ces deux petits sites.</p>
+<h3 id="google-duet-ai">Google Duet AI</h3>
+<p>Ce petit outil conçu par un ingénieur chez Google reprend un peu ce que je vous expliquais précédemment. Il vous suffit de jouer quelques notes de musique, et la machine va essayer de “compléter” votre mélodie en jouant une suite de notes. <a href="https://experiments.withgoogle.com/ai/ai-duet/view/">Google Duet AI</a></p>
+<p>
+  <img src="https://i0.wp.com/i.imgur.com/nvXP3aI.png?resize=945%2C590&amp;#038;ssl=1" alt="Google Duet AI">
+
+
+<em>En bleu les notes que vous avez jouées, en jaune les notes de l’ordinateur</em></p>
+<h3 id="amper-music">Amper Music</h3>
+<p>Celui-ci est encore plus impressionnant. Le site vous permet carrément de créer une courte chanson entièrement à l’aide d’un robot. L’avantage ici, c’est que le piano ne sera pas votre seul instrument. En effet, vous pouvez spécifier le style de musique que vous désirez, le type d’instruments, le rythme et même la durée. Ensuite, laissez l’ordinateur faire le reste et vous obtiendrez une chanson assez convaincante quand on sait que seule une intelligence artificielle en est à l’origine ! <a href="https://www.ampermusic.com/">Amper Music</a></p>
+<p>
+  <img src="https://i0.wp.com/i.imgur.com/Zf8dhNy.jpg?resize=1000%2C745&amp;#038;ssl=1" alt="L&rsquo;interface d&rsquo;Amper Music">
+
+
+<em>L’interface d’Amper Music</em></p>
+<h2 id="conclusion">Conclusion</h2>
+<p>Pour conclure cet article sur la musique et les technologies qui l’entourent, j’aimerais vous montrer une interview donnée par Jim Morrison (chanteur et cofondateur du groupe de rock The Doors) en 1969 au sujet de l’avenir de la musique.</p>
+<p>En 1969, il y a près de 50 ans, Jim Morrison voyait déjà l’électronique dans la musique. Aujourd’hui, en voyant que cela est bel et bien arrivé, on peut se demander si, oui ou non, l’intelligence artificielle se trouvera au cœur de la musique de demain.</p>
+<p>Sources :<br>
+<a href="https://www.tabs4acoustic.com/forum-guitare/blogs/les-trois-axes-de-la-musique-rythme-melodie-et-harmonie-e1015.html">Tabs4acoustic<br>
+</a> <a href="https://composer-sa-musique.fr/la-structure-dune-chanson/">Composer Sa Musique<br>
+</a> <a href="https://h2.university/magazine/c-est-quoi-l-intelligence-artificielle">H2 University<br>
+</a> <a href="https://www.ledigitalab.com/fr/intelligence-artificielle-machine-learning-deep-learning-kezako/">Le Digital Lab<br>
+</a> <a href="http://www.asimovinstitute.org/analyzing-deep-learning-tools-music/">The Asimov Institute<br>
+</a> <a href="https://www.20minutes.fr/culture/2179735-20171201-spotify-collabore-stromae-intelligence-artificielle-nouvel-album">20 minutes</a></p>
+
+
+                
+
+                
+                <hr>
+                <ul class="pager">
+                    
+                    <li class="previous">
+                        <a href="/blog-antoine-delia/pr-55/2018/05/01/i-have-a-dream-8/" data-toggle="tooltip" data-placement="top" title="I have a dream (8/8)">&larr;
+                            Previous Post</a>
+                    </li>
+                    
+                    
+                    <li class="next">
+                        <a href="/blog-antoine-delia/pr-55/2018/05/22/the-cake-is-a-lie/" data-toggle="tooltip" data-placement="top" title="The Cake Is a Lie">Next
+                            Post &rarr;</a>
+                    </li>
+                    
+                </ul>
+                
+
+                
+
+
+
+
+            </div>
+
+            
+            
+            <div class="
+                col-lg-2 col-lg-offset-0
+                visible-lg-block
+                sidebar-container
+                catalog-container">
+                <div class="side-catalog">
+                    <hr class="hidden-sm hidden-xs">
+                    <h5>
+                        <a class="catalog-toggle" href="#">CATALOG</a>
+                    </h5>
+                    <ul class="catalog-body"></ul>
+                </div>
+            </div>
+            
+
+            
+            <div class="
+                col-lg-8 col-lg-offset-2
+                col-md-10 col-md-offset-1
+                sidebar-container">
+
+                
+                
+                <section>
+                    <hr class="hidden-sm hidden-xs">
+                    <h5><a href="/blog-antoine-delia/pr-55/tags/">FEATURED TAGS</a></h5>
+                    <div class="tags">
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        <a href="/blog-antoine-delia/pr-55/tags/culture-club" title="culture club">
+                            culture club
+                        </a>
+                        
+                        
+                        
+                        <a href="/blog-antoine-delia/pr-55/tags/dernier-jour" title="dernier jour">
+                            dernier jour
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a href="/blog-antoine-delia/pr-55/tags/i-have-a-dream" title="i have a dream">
+                            i have a dream
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        <a href="/blog-antoine-delia/pr-55/tags/musique" title="musique">
+                            musique
+                        </a>
+                        
+                        
+                        
+                        <a href="/blog-antoine-delia/pr-55/tags/nostalgie" title="nostalgie">
+                            nostalgie
+                        </a>
+                        
+                        
+                        
+                        <a href="/blog-antoine-delia/pr-55/tags/personnel" title="personnel">
+                            personnel
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a href="/blog-antoine-delia/pr-55/tags/r%C3%A9cits" title="récits">
+                            récits
+                        </a>
+                        
+                        
+                        
+                        <a href="/blog-antoine-delia/pr-55/tags/sur-le-web" title="sur le web">
+                            sur le web
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        
+                    </div>
+                </section>
+                
+
+                
+                
+            </div>
+        </div>
+    </div>
+</article>
+
+
+
+
+<footer>
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+                <ul class="list-inline text-center">
+                    
+                    
+                    
+                    
+                    
+
+		            
+                    
+                    
+                    <li>
+                        <a target="_blank" href="https://github.com/antoinedelia">
+                            <span class="fa-stack fa-lg">
+                                <i class="fas fa-circle fa-stack-2x"></i>
+                                <i class="fab fa-github fa-stack-1x fa-inverse"></i>
+                            </span>
+                        </a>
+                    </li>
+		            
+                    
+                    
+                    
+                    <li>
+                        <a target="_blank" href="https://www.linkedin.com/in/antoinedelia">
+                            <span class="fa-stack fa-lg">
+                                <i class="fas fa-circle fa-stack-2x"></i>
+                                <i class="fab fa-linkedin fa-stack-1x fa-inverse"></i>
+                            </span>
+                        </a>
+                    </li>
+		           
+                    
+                    
+                    <li>
+                        <a target="_blank" href="https://stackoverflow.com/users/4141606/antoine-delia">
+                            <span class="fa-stack fa-lg">
+                                <i class="fas fa-circle fa-stack-2x"></i>
+                                <i class="fab fa-stack-overflow fa-stack-1x fa-inverse"></i>
+                            </span>
+                        </a>
+                    </li>
+                    
+                    
+                    
+                    
+                    
+            
+            
+            
+           
+                   <li>
+                       <a href='' rel="alternate" type="application/rss+xml" title="Blog - Antoine Delia" >
+                           <span class="fa-stack fa-lg">
+                               <i class="fas fa-circle fa-stack-2x"></i>
+                               <i class="fas fa-rss fa-stack-1x fa-inverse"></i>
+                           </span>
+                       </a>
+                   </li>
+            
+             </ul>
+		<p class="copyright text-muted">
+                    Copyright &copy; Blog - Antoine Delia 2026
+                    
+                </p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+
+
+<script>
+    function loadAsync(u, c) {
+      var d = document, t = 'script',
+          o = d.createElement(t),
+          s = d.getElementsByTagName(t)[0];
+      o.src = u;
+      if (c) { o.addEventListener('load', function (e) { c(null, e); }, false); }
+      s.parentNode.insertBefore(o, s);
+    }
+</script>
+
+
+
+
+
+
+<script>
+    
+    if($('#tag_cloud').length !== 0){
+        loadAsync("/js/jquery.tagcloud.js",function(){
+            $.fn.tagcloud.defaults = {
+                
+                color: {start: '#bbbbee', end: '#0085a1'},
+            };
+            $('#tag_cloud a').tagcloud();
+        })
+    }
+</script>
+
+
+<script>
+    (function() {
+        function updateTagcloudColors() {
+            const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+            const startColor = isDark ? '#808080' : '#bbbbee';
+            if($('#tag_cloud').length !== 0 && $.fn.tagcloud) {
+                $.fn.tagcloud.defaults = {
+                    color: {start: startColor, end: '#0085a1'},
+                };
+                $('#tag_cloud a').tagcloud();
+            }
+        }
+
+        
+        $(document).ready(function() {
+            updateTagcloudColors();
+        });
+
+        
+        const observer = new MutationObserver(function(mutations) {
+            mutations.forEach(function(mutation) {
+                if (mutation.attributeName === 'data-theme') {
+                    updateTagcloudColors();
+                }
+            });
+        });
+
+        observer.observe(document.documentElement, {
+            attributes: true,
+            attributeFilter: ['data-theme']
+        });
+    })();
+</script>
+
+
+<script>
+    loadAsync("https://cdn.jsdelivr.net/npm/fastclick@1.0.6/lib/fastclick.min.js", function(){
+        var $nav = document.querySelector("nav");
+        if($nav) FastClick.attach($nav);
+    })
+</script>
+
+
+<script src="/blog-antoine-delia/pr-55/js/theme-toggle.js"></script>
+
+
+
+
+
+
+<script type="text/javascript">
+    function generateCatalog(selector) {
+
+        
+        
+        
+        
+            _containerSelector = 'div.post-container'
+        
+
+        
+        var P = $(_containerSelector), a, n, t, l, i, c;
+        a = P.find('h1,h2,h3,h4,h5,h6');
+
+        
+        $(selector).html('')
+
+        
+        a.each(function () {
+            n = $(this).prop('tagName').toLowerCase();
+            i = "#" + $(this).prop('id');
+            t = $(this).text();
+            c = $('<a href="' + i + '" rel="nofollow" title="' + t + '">' + t + '</a>');
+            l = $('<li class="' + n + '_nav"></li>').append(c);
+            $(selector).append(l);
+        });
+        return true;
+    }
+
+    generateCatalog(".catalog-body");
+
+    
+    $(".catalog-toggle").click((function (e) {
+        e.preventDefault();
+        $('.side-catalog').toggleClass("fold")
+    }))
+
+    
+
+
+    loadAsync("\/blog-antoine-delia\/pr-55\/js\/jquery.nav.js", function () {
+        $('.catalog-body').onePageNav({
+            currentClass: "active",
+            changeHash: !1,
+            easing: "swing",
+            filter: "",
+            scrollSpeed: 700,
+            scrollOffset: 0,
+            scrollThreshold: .2,
+            begin: null,
+            end: null,
+            scrollChange: null,
+            padding: 80
+        });
+    });
+</script>
+
+
+
+
+
+
+
+</body>
+</html>
