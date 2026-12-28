@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Categories on Blog - Antoine Delia</title>
+		<link>https://antoinedelia.github.io/blog-antoine-delia/pr-57/categories/</link>
+		<description>Recent content in Categories on Blog - Antoine Delia</description>
+		<generator>Hugo</generator>
+		<language>fr-FR</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 11 Nov 2024 10:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://antoinedelia.github.io/blog-antoine-delia/pr-57/categories/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Personnel</title>
+				<link>https://antoinedelia.github.io/blog-antoine-delia/pr-57/categories/personnel/</link>
+				<pubDate>Mon, 11 Nov 2024 10:00:00 +0000</pubDate>
+				<guid>https://antoinedelia.github.io/blog-antoine-delia/pr-57/categories/personnel/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Récits</title>
+				<link>https://antoinedelia.github.io/blog-antoine-delia/pr-57/categories/r%C3%A9cits/</link>
+				<pubDate>Sun, 16 Jun 2019 13:41:35 +0000</pubDate>
+				<guid>https://antoinedelia.github.io/blog-antoine-delia/pr-57/categories/r%C3%A9cits/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Sur Le Web</title>
+				<link>https://antoinedelia.github.io/blog-antoine-delia/pr-57/categories/sur-le-web/</link>
+				<pubDate>Sat, 19 Jan 2019 15:39:56 +0000</pubDate>
+				<guid>https://antoinedelia.github.io/blog-antoine-delia/pr-57/categories/sur-le-web/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Culture Club</title>
+				<link>https://antoinedelia.github.io/blog-antoine-delia/pr-57/categories/culture-club/</link>
+				<pubDate>Mon, 07 Jan 2019 08:44:25 +0000</pubDate>
+				<guid>https://antoinedelia.github.io/blog-antoine-delia/pr-57/categories/culture-club/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Musique</title>
+				<link>https://antoinedelia.github.io/blog-antoine-delia/pr-57/categories/musique/</link>
+				<pubDate>Fri, 21 Dec 2018 21:11:24 +0000</pubDate>
+				<guid>https://antoinedelia.github.io/blog-antoine-delia/pr-57/categories/musique/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>
